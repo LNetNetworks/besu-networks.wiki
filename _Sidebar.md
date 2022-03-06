@@ -1,8 +1,14 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Overview][overview]
+* [Networks][networks]
+* [GAS distribution mechanism][gasmechanism]
+* [Consensus protocol][consensusprotocol]
+* [Tutorials][tutorials]
+* [License][license]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[overview]: https://github.com/myproject/wiki/Home
+[networks]: https://github.com/myproject/wiki/Technical-documentation
+[gasmechanism]: https://github.com/myproject/wiki/User-manual
+[consensusprotocol]
+[tutorials]
+[license]
