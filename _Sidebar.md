@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [Overview][overview]
 * [Networks][networks]
 * [GAS distribution mechanism][gasmechanism]
