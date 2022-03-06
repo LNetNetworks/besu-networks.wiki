@@ -1,9 +1,14 @@
-# Menu
+# About
 * [Overview][overview]
+# Networks
 * [Networks][networks]
+# GAS Distribution Mechanism
 * [GAS Distribution Mechanism][gasmechanism]
+# Consensus Protocol
 * [Consensus Protocol][consensusprotocol]
+# Tutorials
 * [Tutorials][tutorials]
+# License
 * [License][license]
 
 [overview]: https://github.com/LACNetNetworks/besu-networks/wiki/Overview
